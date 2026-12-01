@@ -2,6 +2,13 @@
 
 Published release entries are based on verified GitHub tags and publication dates. Pending changes are identified separately.
 
+## 1.8.1 - 2026-11-25
+
+- Fixed the playback-history database migration to use Moodle's valid `XMLDB_TYPE_INTEGER` field type.
+- Added regression tests for schema creation and migration retries, distinguishing the auto-increment primary key from ordinary integer fields.
+
+**Comparison:** [1.8.0...1.8.1](https://github.com/EduardoKrausME/moodle-media_supervideo/compare/1.8.0...1.8.1)
+
 ## 1.8.0 - 2026-11-24
 
 - Added support for YouTube, Vimeo (including unlisted videos), HLS/M3U8, MP4, WebM, OGG and common audio formats.
